@@ -1,0 +1,8 @@
+{
+  "label": "Tests et recette (RDC)",
+  "position": 3,
+  "link": {
+    "type": "generated-index",
+    "description": "Tests automatiques de bout en bout (serveur, application mobile, administration) et cahier de recette de l'application RDC (B27)."
+  }
+}
