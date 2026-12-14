@@ -30,6 +30,13 @@ DB_DATABASE=
 PASSWORD_SALT=
 JWT_SECRET=
 
+# E-mails (login codes, welcome of the administrators): an SMTP server, else SendGrid
+SMTP_HOST=
+SMTP_PORT=587
+# ssl (implicit TLS, port 465) or tls (STARTTLS, port 587); empty = deduced from the port
+SMTP_SECURE=
+SMTP_USER=
+SMTP_PASSWORD=
 SENDGRID_API_KEY=
 
 # Versions of the mobile application checked at start-up (GET /api/app/version)

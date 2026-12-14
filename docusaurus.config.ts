@@ -6,7 +6,8 @@ const config: Config = {
   tagline: "Documentation de l'outil d'observation de classe",
   favicon: "img/favicon.ico",
 
-  url: `https://coachdigital.org/`,
+  // Address of the site, given by the server at build time (DOCS_URL)
+  url: process.env.DOCS_URL || `https://coachdigital.org/`,
   baseUrl: "/docs/",
 
   organizationName: "facebook", // Usually your GitHub org/user name.
