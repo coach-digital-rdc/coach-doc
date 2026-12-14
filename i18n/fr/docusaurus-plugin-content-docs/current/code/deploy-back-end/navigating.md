@@ -26,7 +26,14 @@ DB_DATABASE=coaching
 JWT_SECRET=
 PASSWORD_SALT=
 
-# Envoi des codes de connexion ; vide en développement (le code s'affiche dans le journal du serveur)
+# Envoi des courriels (codes de connexion, bienvenue des administrateurs) : par un serveur SMTP,
+# sinon par SendGrid. Tout vide en développement : le code s'affiche dans le journal du serveur.
+SMTP_HOST=
+SMTP_PORT=587
+# ssl (TLS implicite, port 465) ou tls (STARTTLS, port 587) ; vide = déduit du port
+SMTP_SECURE=
+SMTP_USER=
+SMTP_PASSWORD=
 SENDGRID_API_KEY=
 # Expéditeur des courriels et adresse de l'administration citée dans le courriel de bienvenue
 MAIL_FROM=
